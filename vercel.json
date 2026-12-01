@@ -1,0 +1,7 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/velachery", "destination": "/", "permanent": true },
+    { "source": "/velachery/", "destination": "/", "permanent": true }
+  ]
+}
