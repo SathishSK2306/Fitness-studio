@@ -1,3 +1,5 @@
+import { Dumbbell, Flame, Target, TrendingUp, HeartHandshake, HeartPulse } from "lucide-react";
+
 /* =========================================================
    Muscle Markz Fitness Studio — MADIPAKKAM (shown at "/madipakkam/")
 
@@ -46,6 +48,7 @@ const u = (id, w = 900) => `https://images.unsplash.com/photo-${id}?auto=format&
 export const IMAGES = {
   hero: u("1571902943202-507ec2618e8f", 1200),
   heroSmall: u("1517963879433-6ad2b056d712", 600),
+  programFeature: u("1593079831268-3381b0db4a77", 1000),
   gallery: [
     { src: u("1574680096145-d05b474e2155", 900), alt: "Member training with dumbbells" },
     { src: u("1605296867304-46d5465a13f1", 900), alt: "Gym floor" },
@@ -58,12 +61,12 @@ export const IMAGES = {
 
 // TODO: confirm the programs this branch runs.
 export const PROGRAMS = [
-  { title: "Strength & Muscle", text: "Structured lifting plans with progressive overload. Coaches correct your form rep by rep, so you build size and strength without injuries.", tags: ["Beginner friendly", "Free weights", "Machines"] },
-  { title: "Fat Loss", text: "Weight training plus conditioning circuits, paired with a simple diet plan you can actually follow at home.", tags: ["Conditioning", "Diet plan"] },
-  { title: "Personal Training", text: "One coach, one plan, one goal: yours. Weekly check-ins, progress tracking and full accountability.", tags: ["1-on-1", "Progress tracking"] },
-  { title: "Weight Gain", text: "For the naturally lean. A calorie-smart diet and heavy compound lifts to put on healthy weight.", tags: ["Diet plan", "Compound lifts"] },
-  { title: "Women's Training", text: "A women-owned brand with a respectful, comfortable space to train for strength, tone and confidence.", tags: ["Safe space", "Guided"] },
-  { title: "Cardio & Stamina", text: "Build the engine: treadmill, cycle and HIIT finishers to improve endurance and heart health.", tags: ["HIIT", "Endurance"] },
+  { icon: Dumbbell, title: "Strength & Muscle", text: "Structured lifting plans with progressive overload. Coaches correct your form rep by rep, so you build size and strength without injuries.", tags: ["Beginner friendly", "Free weights", "Machines"] },
+  { icon: Flame, title: "Fat Loss", text: "Weight training plus conditioning circuits, paired with a simple diet plan you can actually follow at home.", tags: ["Conditioning", "Diet plan"] },
+  { icon: Target, title: "Personal Training", text: "One coach, one plan, one goal: yours. Weekly check-ins, progress tracking and full accountability.", tags: ["1-on-1", "Progress tracking"] },
+  { icon: TrendingUp, title: "Weight Gain", text: "For the naturally lean. A calorie-smart diet and heavy compound lifts to put on healthy weight.", tags: ["Diet plan", "Compound lifts"] },
+  { icon: HeartHandshake, title: "Women's Training", text: "A women-owned brand with a respectful, comfortable space to train for strength, tone and confidence.", tags: ["Safe space", "Guided"] },
+  { icon: HeartPulse, title: "Cardio & Stamina", text: "Build the engine: treadmill, cycle and HIIT finishers to improve endurance and heart health.", tags: ["HIIT", "Endurance"] },
 ];
 
 export const STEPS = [
@@ -74,5 +77,7 @@ export const STEPS = [
 
 // Real Google reviews only. Leave empty to hide the section.
 export const REVIEWS = [];
+
+export const TICKER = ["STRENGTH", "FAT LOSS", "WEIGHT GAIN", "PERSONAL TRAINING", "DIET PLANS", "MADIPAKKAM"];
 
 export const GOALS = ["Weight gain", "Muscle building", "Fat loss", "Strength training", "Personal training", "General fitness"];

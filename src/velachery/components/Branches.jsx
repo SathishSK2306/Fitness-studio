@@ -17,6 +17,7 @@ export default function Branches() {
               <Reveal key={b.key} delay={i * 0.12} from={i ? "right" : "left"}>
                 <motion.a
                   href={here ? "#contact" : b.href}
+                  data-branch={here ? undefined : b.key}
                   className={`branch-card ${here ? "here" : ""}`}
                   whileHover={{ y: -6 }}
                 >

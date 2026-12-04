@@ -41,7 +41,7 @@ export default function Nav() {
     <>
       <header className={`mp-nav ${scrolled ? "scrolled" : ""} ${open ? "menu-open" : ""}`}>
         <div className="mp-nav-pill">
-          <Logo onClick={() => go("home")} light={open} />
+          <Logo onClick={() => go("home")} />
           <nav className="mp-links" aria-label="Main">
             {NAV_LINKS.map((l) => (
               <a
@@ -56,10 +56,10 @@ export default function Nav() {
               </a>
             ))}
           </nav>
-          <a href={OTHER.href} className="mp-branch-link">
+          <a href={OTHER.href} data-branch={OTHER.key} className="mp-branch-link">
             {OTHER.area} branch <ArrowUpRight size={14} />
           </a>
-          <a href={BRANCH.phoneHref} className="mp-btn mp-btn-ink mp-btn-sm mp-nav-call">
+          <a href={BRANCH.phoneHref} className="mp-btn mp-btn-volt mp-btn-sm mp-nav-call">
             <Phone size={15} /> Call
           </a>
           <button
@@ -110,10 +110,10 @@ export default function Nav() {
               animate={{ opacity: 1 }}
               transition={{ delay: 0.55 }}
             >
-              <a href={BRANCH.phoneHref} className="mp-btn mp-btn-accent mp-btn-block">
+              <a href={BRANCH.phoneHref} className="mp-btn mp-btn-volt mp-btn-block">
                 <Phone size={18} /> {BRANCH.phoneDisplay}
               </a>
-              <a href={OTHER.href} className="mp-menu-branch">
+              <a href={OTHER.href} data-branch={OTHER.key} className="mp-menu-branch">
                 Also visit our {OTHER.areaLong} branch <ArrowUpRight size={18} />
               </a>
             </motion.div>

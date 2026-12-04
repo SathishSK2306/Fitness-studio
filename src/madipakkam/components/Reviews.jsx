@@ -23,7 +23,7 @@ export default function Reviews() {
             </Reveal>
           ))}
         </div>
-        <a href={BRANCH.googleReviews} target="_blank" rel="noopener noreferrer" className="mp-btn mp-btn-line mp-review-more">
+        <a href={BRANCH.googleReviews} target="_blank" rel="noopener noreferrer" className="mp-btn mp-btn-glass mp-review-more">
           See all reviews on Google <ArrowUpRight size={18} />
         </a>
       </div>

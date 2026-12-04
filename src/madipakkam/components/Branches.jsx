@@ -16,7 +16,7 @@ export default function Branches() {
             const here = b.key === BRANCH.key;
             return (
               <Reveal key={b.key} delay={i * 0.1}>
-                <a href={here ? "#contact" : b.href} className={`mp-branch ${here ? "here" : ""}`}>
+                <a href={here ? "#contact" : b.href} data-branch={here ? undefined : b.key} className={`mp-branch ${here ? "here" : ""}`}>
                   <span className="mp-branch-tag">{here ? "You're here" : "Main branch"}</span>
                   <h3>{b.area}</h3>
                   <p><MapPin size={16} /> {b.addressShort}</p>

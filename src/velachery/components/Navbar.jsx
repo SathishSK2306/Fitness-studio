@@ -100,7 +100,7 @@ export default function Navbar() {
             ))}
           </nav>
 
-          <a href={OTHER.href} className="branch-link" title={`Go to our ${OTHER.area} branch`}>
+          <a href={OTHER.href} data-branch={OTHER.key} className="branch-link" title={`Go to our ${OTHER.area} branch`}>
             {OTHER.area} <ArrowUpRight size={15} />
           </a>
 
@@ -174,7 +174,7 @@ export default function Navbar() {
               </nav>
 
               <motion.div className="drawer-footer" variants={item}>
-                <a href={OTHER.href} className="drawer-branch">
+                <a href={OTHER.href} data-branch={OTHER.key} className="drawer-branch">
                   <span>
                     <small>Our other branch</small>
                     {OTHER.areaLong}

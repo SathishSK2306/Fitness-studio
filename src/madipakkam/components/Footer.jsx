@@ -22,7 +22,7 @@ export default function Footer() {
                 {l.label}
               </a>
             ))}
-            <a href={OTHER.href}>{OTHER.area} branch ↗</a>
+            <a href={OTHER.href} data-branch={OTHER.key}>{OTHER.area} branch ↗</a>
           </nav>
           <a href={BRANCH.phoneHref} className="mp-footer-phone">{BRANCH.phoneDisplay}</a>
         </div>

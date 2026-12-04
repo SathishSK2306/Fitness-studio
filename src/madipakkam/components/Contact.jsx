@@ -75,7 +75,7 @@ export default function Contact() {
                   ))}
                 </div>
               </fieldset>
-              <motion.button type="submit" className="mp-btn mp-btn-accent mp-btn-block" whileTap={{ scale: 0.97 }}>
+              <motion.button type="submit" className="mp-btn mp-btn-volt mp-btn-block" whileTap={{ scale: 0.97 }}>
                 Send on WhatsApp <ArrowRight size={18} className="arrow" />
               </motion.button>
               <AnimatePresence mode="wait">

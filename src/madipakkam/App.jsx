@@ -3,6 +3,7 @@ import WhatsAppFloat from "../shared/WhatsAppFloat";
 import { waLink } from "../data/madipakkam";
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
+import Ticker from "./components/Ticker";
 import Studio from "./components/Studio";
 import Programs from "./components/Programs";
 import Steps from "./components/Steps";
@@ -19,6 +20,7 @@ export default function App() {
       <Nav />
       <main>
         <Hero />
+        <Ticker />
         <Studio />
         <Programs />
         <Steps />
