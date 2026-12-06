@@ -28,7 +28,8 @@ export default function Footer() {
         </div>
         <p className="mp-wordmark" aria-hidden="true">Muscle Markz</p>
         <p className="mp-copy">
-          © {new Date().getFullYear()} <a href="https://aaradhyaeywa.com" target="_blank" rel="noopener" className="mp-credit">Aaradhya</a> eywa. All rights reserved.
+          © {new Date().getFullYear()} {BRANCH.name}. All rights reserved. · Designed &amp; developed by{" "}
+          <a href="https://www.aaradhyaeywa.com" target="_blank" rel="noopener" className="mp-credit">Aaradhya Eywa</a>
         </p>
       </div>
     </footer>

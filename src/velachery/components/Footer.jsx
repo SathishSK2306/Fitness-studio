@@ -31,7 +31,8 @@ export default function Footer() {
         </div>
       </div>
       <p className="copyright">
-        © {new Date().getFullYear()} <a href="https://aaradhyaeywa.com" target="_blank" rel="noopener" className="credit">Aaradhya</a> eywa. All rights reserved.
+        © {new Date().getFullYear()} {BRANCH.name}. All rights reserved. · Designed &amp; developed by{" "}
+        <a href="https://www.aaradhyaeywa.com" target="_blank" rel="noopener" className="credit">Aaradhya Eywa</a>
       </p>
     </footer>
   );
