@@ -10,6 +10,7 @@ import Steps from "./components/Steps";
 import Gallery from "./components/Gallery";
 import Reviews from "./components/Reviews";
 import Branches from "./components/Branches";
+import Faq from "./components/Faq";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 
@@ -27,6 +28,7 @@ export default function App() {
         <Gallery />
         <Reviews />
         <Branches />
+        <Faq />
         <Contact />
       </main>
       <Footer />

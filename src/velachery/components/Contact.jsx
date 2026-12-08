@@ -2,6 +2,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { MapPin, Phone, Instagram, Clock, ArrowRight } from "lucide-react";
 import Reveal from "../../shared/Reveal";
+import { trackLead } from "../../shared/analytics";
 import SectionHead from "./SectionHead";
 import { BRANCH, GOALS, waLink } from "../../data/velachery";
 
@@ -25,6 +26,7 @@ export default function Contact() {
     if (errs.name || errs.goal) return;
     const msg = `Hi Muscle Markz Velachery! I'm ${name.trim()}. I'm interested in ${goal.toLowerCase()}. Could you share membership details?`;
     window.open(waLink(msg), "_blank", "noopener");
+    trackLead(goal);
     setSent(true);
     setName("");
     setGoal("");

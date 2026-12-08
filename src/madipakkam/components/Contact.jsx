@@ -2,6 +2,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { MapPin, Phone, Clock, Instagram, ArrowRight } from "lucide-react";
 import Reveal from "../../shared/Reveal";
+import { trackLead } from "../../shared/analytics";
 import { BRANCH, GOALS, waLink } from "../../data/madipakkam";
 
 const INFO = [
@@ -26,6 +27,7 @@ export default function Contact() {
     setError(false);
     const msg = `Hi Muscle Markz Madipakkam! I'm ${name.trim()}. I'm interested in ${goal.toLowerCase()}. Could you share membership details?`;
     window.open(waLink(msg), "_blank", "noopener");
+    trackLead(goal);
     setSent(true);
     setName("");
     setGoal("");

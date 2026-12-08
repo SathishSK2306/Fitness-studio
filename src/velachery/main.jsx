@@ -2,6 +2,7 @@ import React from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App.jsx";
 import { initBranchTransitions, hideBoot } from "../shared/branchTransition";
+import { initAnalytics } from "../shared/analytics";
 import "../shared/transition.css";
 import "./velachery.css";
 
@@ -12,4 +13,5 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 );
 
 initBranchTransitions();
+initAnalytics("velachery");
 hideBoot();

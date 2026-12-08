@@ -13,6 +13,7 @@ import WhyUs from "./components/WhyUs";
 import Gallery from "./components/Gallery";
 import Reviews from "./components/Reviews";
 import Branches from "./components/Branches";
+import Faq from "./components/Faq";
 import CtaBand from "./components/CtaBand";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -44,6 +45,7 @@ export default function App() {
         <Gallery />
         <Reviews />
         <Branches />
+        <Faq />
         <CtaBand />
         <Contact />
       </main>
