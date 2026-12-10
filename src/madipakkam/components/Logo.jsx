@@ -1,7 +1,7 @@
 export default function Logo({ onClick, light = false }) {
   return (
     <a
-      href={import.meta.env.DEV ? "/madipakkam/" : "/"}
+      href="/madipakkam/"
       className={`mp-logo ${light ? "light" : ""}`}
       aria-label="Muscle Markz Fitness Studio Madipakkam home"
       onClick={(e) => {
