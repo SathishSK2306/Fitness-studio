@@ -11,10 +11,8 @@ export default function Logo({ onClick, light = false }) {
         }
       }}
     >
-      <span className="mp-logo-mark">M</span>
-      <span className="mp-logo-text">
-        Muscle Markz<small>Madipakkam</small>
-      </span>
+      <img src="/logo.png" alt="Muscle Markz Fitness Studio" width="427" height="240" className="mp-logo-img" decoding="async" />
+      <span className="mp-logo-branch">Madipakkam</span>
     </a>
   );
 }

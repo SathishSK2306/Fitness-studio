@@ -11,10 +11,8 @@ export default function Logo({ onClick }) {
         }
       }}
     >
-      <span className="logo-mark">M</span>
-      <span className="logo-text">
-        MUSCLE MARKZ<small>FITNESS · VELACHERY</small>
-      </span>
+      <img src="/logo.png" alt="Muscle Markz Fitness Studio" width="427" height="240" className="logo-img" decoding="async" />
+      <span className="logo-branch">Velachery</span>
     </a>
   );
 }
