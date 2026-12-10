@@ -1,7 +1,8 @@
+import { MADIPAKKAM_URL } from "../../site.config.js";
 import { Dumbbell, Flame, Target, TrendingUp, HeartHandshake, HeartPulse } from "lucide-react";
 
 /* =========================================================
-   Muscle Markz Fitness Studio — MADIPAKKAM (shown at "/madipakkam/")
+   Muscle Markz Fitness Studio — MADIPAKKAM (its own website: madipakkam.musclemarkz.com)
 
    ⚠ PLACEHOLDER DETAILS. The client has not shared this branch's
    Google listing yet. Replace every line marked TODO before launch
@@ -13,7 +14,7 @@ export const BRANCH = {
   name: "Muscle Markz Fitness Studio",
   area: "Madipakkam",
   areaLong: "Madipakkam, Chennai",
-  href: "/madipakkam/",
+  href: import.meta.env.DEV ? "/madipakkam/" : `${MADIPAKKAM_URL}/`, // own website
   phoneDisplay: "086100 56003", // TODO: Madipakkam phone (currently Velachery's number)
   phoneHref: "tel:+918610056003", // TODO
   whatsapp: "918610056003", // TODO

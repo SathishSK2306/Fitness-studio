@@ -1,3 +1,4 @@
+import { SITE_URL } from "../../site.config.js";
 import {
   Dumbbell, Flame, Target, TrendingUp, Apple, Users, HeartPulse, Weight,
 } from "lucide-react";
@@ -13,7 +14,7 @@ export const BRANCH = {
   name: "Muscle Markz Fitness Studio",
   area: "Velachery",
   areaLong: "Velachery 100 Feet Road",
-  href: "/",
+  href: import.meta.env.DEV ? "/" : `${SITE_URL}/`,
   phoneDisplay: "086100 56003",
   phoneHref: "tel:+918610056003",
   whatsapp: "918610056003", // CONFIRM: is this number on WhatsApp?

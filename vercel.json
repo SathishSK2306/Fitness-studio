@@ -3,17 +3,13 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "madipakkam.musclemarkz.com" }],
-      "destination": "https://www.musclemarkz.com/madipakkam/",
-      "permanent": true
-    },
-    {
-      "source": "/:path*",
       "has": [{ "type": "host", "value": "velachery.musclemarkz.com" }],
       "destination": "https://www.musclemarkz.com/",
       "permanent": true
     },
-    { "source": "/velachery", "destination": "/", "permanent": true },
-    { "source": "/velachery/", "destination": "/", "permanent": true }
+    { "source": "/madipakkam", "destination": "https://madipakkam.musclemarkz.com/", "permanent": true },
+    { "source": "/madipakkam/:path*", "destination": "https://madipakkam.musclemarkz.com/", "permanent": true },
+    { "source": "/velachery", "destination": "https://www.musclemarkz.com/", "permanent": true },
+    { "source": "/velachery/:path*", "destination": "https://www.musclemarkz.com/", "permanent": true }
   ]
 }
